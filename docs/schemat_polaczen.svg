@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" xml:lang="pl" role="img"
+     aria-label="Schemat połączeń: Wemos D1 mini z czujnikami VL53L0X (poziom soli) i MCP9808 (temperatura kotłowni) na magistrali I2C">
+<defs>
+  <style type="text/css"><![CDATA[ text { font-family: Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif; } ]]></style>
+  <marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 Z" fill="#D32F2F"/></marker><marker id="m33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 Z" fill="#C62828"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 Z" fill="#212121"/></marker><marker id="msda" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 Z" fill="#1565C0"/></marker><marker id="mscl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 Z" fill="#2E7D32"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1200" fill="#FFFFFF"/>
+<rect x="16" y="16" width="1568" height="1168" rx="8" fill="#FFFFFF" stroke="#E0E4E8" stroke-width="1.5"/>
+<text x="800" y="52" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Schemat połączeń — kotłownia i poziom soli</text>
+<text x="800" y="76" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#4A5560" text-anchor="middle">Wemos D1 mini (ESP8266)  ·  magistrala I2C  ·  VL53L0X (poziom soli)  ·  MCP9808 (temperatura kotłowni)</text>
+<rect x="1340" y="36" width="224" height="26" rx="13" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.2"/>
+<text x="1452" y="54" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0D47A1" text-anchor="middle">piny I2C według szkicu</text>
+<rect x="40" y="92" width="1520" height="44" rx="6" fill="#FFF4D6" stroke="#C62828" stroke-width="1.8"/>
+<rect x="40" y="92" width="12" height="44" rx="6" fill="#C62828"/>
+<rect x="50" y="92" width="8" height="44" fill="#C62828"/>
+<path d="M 76,126 L 90,100 L 104,126 Z" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="90" y="121" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828" text-anchor="middle">!</text>
+<text x="118" y="120" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="start">UWAGA: nie podłączaj 5 V do żadnego GPIO ani linii I2C.  GPIO ESP8266 pracuje wyłącznie przy 3,3 V.</text>
+<rect x="43" y="160" width="400" height="700" rx="12" fill="#000000" opacity="0.07"/>
+<rect x="40" y="156" width="400" height="700" rx="12" fill="#F4F7FB" stroke="#1E3A5F" stroke-width="2"/>
+<clipPath id="cw"><rect x="40" y="156" width="400" height="700" rx="12"/></clipPath>
+<rect x="40" y="156" width="400" height="50" fill="#1E3A5F" clip-path="url(#cw)"/>
+<text x="240" y="177" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Wemos D1 mini</text>
+<text x="240" y="195" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#E8EEF5" text-anchor="middle">ESP8266  ·  ESP_02</text>
+<rect x="563" y="160" width="400" height="700" rx="12" fill="#000000" opacity="0.07"/>
+<rect x="560" y="156" width="400" height="700" rx="12" fill="#F7F5FB" stroke="#4A3B6B" stroke-width="2"/>
+<clipPath id="cb"><rect x="560" y="156" width="400" height="700" rx="12"/></clipPath>
+<rect x="560" y="156" width="400" height="50" fill="#4A3B6B" clip-path="url(#cb)"/>
+<text x="760" y="177" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Magistrala I2C + zasilanie 3,3 V</text>
+<text x="760" y="195" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#E8EEF5" text-anchor="middle">wspólne linie dla obu czujników</text>
+<rect x="1083" y="160" width="480" height="334" rx="12" fill="#000000" opacity="0.07"/>
+<rect x="1080" y="156" width="480" height="334" rx="12" fill="#F2F8F7" stroke="#0F5B56" stroke-width="2"/>
+<clipPath id="cv"><rect x="1080" y="156" width="480" height="334" rx="12"/></clipPath>
+<rect x="1080" y="156" width="480" height="50" fill="#0F5B56" clip-path="url(#cv)"/>
+<text x="1320" y="177" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Czujnik odległości VL53L0X</text>
+<text x="1320" y="195" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#E8EEF5" text-anchor="middle">poziom soli  ·  odległość w mm</text>
+<rect x="1083" y="530" width="480" height="330" rx="12" fill="#000000" opacity="0.07"/>
+<rect x="1080" y="526" width="480" height="330" rx="12" fill="#FDF7F2" stroke="#8A4B1F" stroke-width="2"/>
+<clipPath id="cm"><rect x="1080" y="526" width="480" height="330" rx="12"/></clipPath>
+<rect x="1080" y="526" width="480" height="50" fill="#8A4B1F" clip-path="url(#cm)"/>
+<text x="1320" y="547" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Czujnik temperatury MCP9808</text>
+<text x="1320" y="565" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#E8EEF5" text-anchor="middle">temperatura w kotłowni  ·  °C</text>
+<text x="56" y="226" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7A8A99" text-anchor="start">ZASILANIE</text>
+<line x1="56" y1="232" x2="420" y2="232" stroke="#D5DCE3" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="250" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4A5560" text-anchor="start">5 V z USB albo z pinu 5V *</text>
+<text x="424" y="275" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828" text-anchor="end">3V3</text>
+<text x="56" y="275" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4A5560" text-anchor="start">wyjście 3,3 V → VCC czujników *</text>
+<text x="56" y="300" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7A8A99" text-anchor="start">MAGISTRALA I2C</text>
+<line x1="56" y1="306" x2="420" y2="306" stroke="#D5DCE3" stroke-width="1" stroke-linecap="round"/>
+<text x="424" y="335" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0" text-anchor="end">D2</text>
+<text x="424" y="351" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#4A5560" text-anchor="end">(GPIO4)</text>
+<text x="56" y="335" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4A5560" text-anchor="start">I2C SDA  —  Wire.begin(SDA, SCL)</text>
+<text x="424" y="395" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="end">D1</text>
+<text x="424" y="411" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#4A5560" text-anchor="end">(GPIO5)</text>
+<text x="56" y="395" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4A5560" text-anchor="start">I2C SCL  —  Wire.begin(SDA, SCL)</text>
+<text x="56" y="424" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7A8A99" text-anchor="start">MASA</text>
+<line x1="56" y1="430" x2="420" y2="430" stroke="#D5DCE3" stroke-width="1" stroke-linecap="round"/>
+<text x="424" y="455" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#212121" text-anchor="end">G</text>
+<text x="56" y="455" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4A5560" text-anchor="start">masa wspólna → GND czujników</text>
+<text x="56" y="510" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7A8A99" text-anchor="start">UWAGI</text>
+<line x1="56" y1="516" x2="420" y2="516" stroke="#D5DCE3" stroke-width="1" stroke-linecap="round"/>
+<rect x="54" y="526" width="372" height="40" rx="6" fill="#EEF6EE" stroke="#C8E0C8"/>
+<text x="66" y="551" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1B5E20" text-anchor="start">D4 (GPIO2): wbudowana niebieska dioda — miga przy wysyłce</text>
+<rect x="54" y="576" width="372" height="52" rx="6" fill="#FFF8E1" stroke="#E6D59A"/>
+<text x="66" y="592" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" fill="#6D4C00"><tspan x="66" dy="0">Serial (USB) 115200 — log startu i odczyty.</tspan><tspan x="66" dy="16">Aktualizacje na co dzień przez OTA.</tspan></text>
+<rect x="54" y="638" width="372" height="52" rx="6" fill="#FFEBEE" stroke="#E6A6A6"/>
+<text x="66" y="654" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" fill="#7F1D1D"><tspan x="66" dy="0">5 V tylko na USB lub pin 5V — nigdy na 3V3,</tspan><tspan x="66" dy="16">D1, D2 ani inne GPIO.</tspan></text>
+<rect x="54" y="700" width="372" height="52" rx="6" fill="#FDECEC" stroke="#F0C4C4"/>
+<text x="66" y="716" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" fill="#7F1D1D"><tspan x="66" dy="0">* Zasilanie 5 V i zasilanie czujników z 3V3:</tspan><tspan x="66" dy="16">typowe dla Wemos D1 mini, bez zdjęcia instalacji.</tspan></text>
+<text x="240" y="826" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Wi-Fi  ·  MQTT  ·  OTA</text>
+<line x1="610" y1="270" x2="610" y2="640" stroke="#C62828" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="690" y1="330" x2="690" y2="690" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="770" y1="390" x2="770" y2="740" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="850" y1="450" x2="850" y2="790" stroke="#212121" stroke-width="3.2" stroke-linecap="round"/>
+<text x="610" y="246" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle">3,3 V</text>
+<text x="690" y="306" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1565C0" text-anchor="middle">SDA</text>
+<text x="770" y="366" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle">SCL</text>
+<text x="850" y="426" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#212121" text-anchor="middle">GND</text>
+<path d="M 440,270 L 610,270" fill="none" stroke="#C62828" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m33)"/>
+<path d="M 440,330 L 601,330 A 9 9 0 0 1 619,330 L 690,330" fill="none" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#msda)"/>
+<path d="M 440,390 L 601,390 A 9 9 0 0 1 619,390 L 681,390 A 9 9 0 0 1 699,390 L 770,390" fill="none" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mscl)"/>
+<path d="M 440,450 L 601,450 A 9 9 0 0 1 619,450 L 681,450 A 9 9 0 0 1 699,450 L 761,450 A 9 9 0 0 1 779,450 L 850,450" fill="none" stroke="#212121" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mg)"/>
+<text x="500" y="260" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">3,3 V</text>
+<text x="500" y="320" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1565C0" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SDA</text>
+<text x="500" y="380" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SCL</text>
+<text x="500" y="440" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#212121" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">GND</text>
+<path d="M 610,270 L 1080,270" fill="none" stroke="#C62828" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m33)"/>
+<path d="M 690,330 L 1080,330" fill="none" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#msda)"/>
+<path d="M 770,390 L 1080,390" fill="none" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mscl)"/>
+<path d="M 850,450 L 1080,450" fill="none" stroke="#212121" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mg)"/>
+<text x="1015" y="260" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">VCC</text>
+<text x="1015" y="320" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1565C0" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SDA</text>
+<text x="1015" y="380" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SCL</text>
+<text x="1015" y="440" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#212121" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">GND</text>
+<path d="M 610,640 L 681,640 A 9 9 0 0 1 699,640 L 761,640 A 9 9 0 0 1 779,640 L 841,640 A 9 9 0 0 1 859,640 L 1080,640" fill="none" stroke="#C62828" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m33)"/>
+<path d="M 690,690 L 761,690 A 9 9 0 0 1 779,690 L 841,690 A 9 9 0 0 1 859,690 L 1080,690" fill="none" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#msda)"/>
+<path d="M 770,740 L 841,740 A 9 9 0 0 1 859,740 L 1080,740" fill="none" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mscl)"/>
+<path d="M 850,790 L 1080,790" fill="none" stroke="#212121" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mg)"/>
+<text x="1015" y="629" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C62828" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">VCC</text>
+<text x="1015" y="679" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1565C0" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SDA</text>
+<text x="1015" y="729" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2E7D32" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SCL</text>
+<text x="1015" y="779" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#212121" text-anchor="middle" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">GND</text>
+<circle cx="610" cy="270" r="6.6" fill="#FFFFFF" stroke="#C62828" stroke-width="1"/><circle cx="610" cy="270" r="5" fill="#C62828"/>
+<circle cx="690" cy="330" r="6.6" fill="#FFFFFF" stroke="#1565C0" stroke-width="1"/><circle cx="690" cy="330" r="5" fill="#1565C0"/>
+<circle cx="770" cy="390" r="6.6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><circle cx="770" cy="390" r="5" fill="#2E7D32"/>
+<circle cx="850" cy="450" r="6.6" fill="#FFFFFF" stroke="#212121" stroke-width="1"/><circle cx="850" cy="450" r="5" fill="#212121"/>
+<circle cx="610" cy="640" r="6.6" fill="#FFFFFF" stroke="#C62828" stroke-width="1"/><circle cx="610" cy="640" r="5" fill="#C62828"/>
+<circle cx="690" cy="690" r="6.6" fill="#FFFFFF" stroke="#1565C0" stroke-width="1"/><circle cx="690" cy="690" r="5" fill="#1565C0"/>
+<circle cx="770" cy="740" r="6.6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><circle cx="770" cy="740" r="5" fill="#2E7D32"/>
+<circle cx="850" cy="790" r="6.6" fill="#FFFFFF" stroke="#212121" stroke-width="1"/><circle cx="850" cy="790" r="5" fill="#212121"/>
+<circle cx="440" cy="270" r="7.6" fill="#FFFFFF" stroke="#C62828" stroke-width="1"/><circle cx="440" cy="270" r="6" fill="#C62828"/>
+<circle cx="440" cy="330" r="7.6" fill="#FFFFFF" stroke="#1565C0" stroke-width="1"/><circle cx="440" cy="330" r="6" fill="#1565C0"/>
+<circle cx="440" cy="390" r="7.6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><circle cx="440" cy="390" r="6" fill="#2E7D32"/>
+<circle cx="440" cy="450" r="7.6" fill="#FFFFFF" stroke="#212121" stroke-width="1"/><circle cx="440" cy="450" r="6" fill="#212121"/>
+<circle cx="1080" cy="270" r="7.6" fill="#FFFFFF" stroke="#C62828" stroke-width="1"/><circle cx="1080" cy="270" r="6" fill="#C62828"/>
+<circle cx="1080" cy="330" r="7.6" fill="#FFFFFF" stroke="#1565C0" stroke-width="1"/><circle cx="1080" cy="330" r="6" fill="#1565C0"/>
+<circle cx="1080" cy="390" r="7.6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><circle cx="1080" cy="390" r="6" fill="#2E7D32"/>
+<circle cx="1080" cy="450" r="7.6" fill="#FFFFFF" stroke="#212121" stroke-width="1"/><circle cx="1080" cy="450" r="6" fill="#212121"/>
+<circle cx="1080" cy="640" r="7.6" fill="#FFFFFF" stroke="#C62828" stroke-width="1"/><circle cx="1080" cy="640" r="6" fill="#C62828"/>
+<circle cx="1080" cy="690" r="7.6" fill="#FFFFFF" stroke="#1565C0" stroke-width="1"/><circle cx="1080" cy="690" r="6" fill="#1565C0"/>
+<circle cx="1080" cy="740" r="7.6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1"/><circle cx="1080" cy="740" r="6" fill="#2E7D32"/>
+<circle cx="1080" cy="790" r="7.6" fill="#FFFFFF" stroke="#212121" stroke-width="1"/><circle cx="1080" cy="790" r="6" fill="#212121"/>
+<rect x="580" y="600" width="360" height="0" rx="6" fill="none"/>
+<text x="1098" y="275" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828" text-anchor="start">VCC</text>
+<text x="1098" y="335" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0" text-anchor="start">SDA</text>
+<text x="1098" y="395" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">SCL</text>
+<text x="1098" y="455" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#212121" text-anchor="start">GND</text>
+<text x="1098" y="645" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828" text-anchor="start">VCC</text>
+<text x="1098" y="695" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0" text-anchor="start">SDA</text>
+<text x="1098" y="745" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="start">SCL</text>
+<text x="1098" y="795" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#212121" text-anchor="start">GND</text>
+<line x1="1180" y1="222" x2="1180" y2="474" stroke="#CFE3E1" stroke-width="1.2"/>
+<text x="1200" y="240" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0F5B56" text-anchor="start">Adres I2C: 0x29 (domyślny)</text>
+<text x="1200" y="270" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Pomiar: odległość w mm</text>
+<text x="1200" y="296" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Publikacja: ESP_02_mqtt/distancemm</text>
+<text x="1200" y="326" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Montaż: nad powierzchnią soli,</text>
+<text x="1200" y="346" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">okienko skierowane w dół *</text>
+<text x="1200" y="376" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Zasięg typowo do ok. 2 m *</text>
+<text x="1200" y="406" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Pozostałe piny modułu (XSHUT,</text>
+<text x="1200" y="426" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">GPIO1) nieużywane w szkicu</text>
+<line x1="1180" y1="596" x2="1180" y2="840" stroke="#EAD9CB" stroke-width="1.2"/>
+<text x="1200" y="612" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#8A4B1F" text-anchor="start">Adres I2C: 0x18 (domyślny)</text>
+<text x="1200" y="642" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Pomiar: temperatura w °C</text>
+<text x="1200" y="668" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Publikacja: ESP_02_mqtt/temperature</text>
+<text x="1200" y="698" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Piny adresowe A0–A2: domyślnie</text>
+<text x="1200" y="718" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">0x18 (bez zmian zworek)</text>
+<text x="1200" y="748" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">Pozostały pin modułu (Alert)</text>
+<text x="1200" y="768" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1A1A1A" text-anchor="start">nieużywany w szkicu</text>
+<rect x="40" y="880" width="1000" height="290" rx="10" fill="#F4F6F8" stroke="#CFD8DC" stroke-width="1.5"/>
+<text x="60" y="908" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="start">Uwagi montażowe</text>
+<circle cx="68" cy="934" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="938" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">I2C: D2 (GPIO4) = SDA, D1 (GPIO5) = SCL — tak ustawia szkic: Wire.begin(SDA_IO, SCL_IO).</text>
+<circle cx="68" cy="963" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="967" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">Oba czujniki wiszą na tej samej magistrali; VCC obu z pinu 3V3, GND obu z pinu G.</text>
+<circle cx="68" cy="992" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="996" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">Adresy I2C domyślne: VL53L0X 0x29, MCP9808 0x18 — nie kolidują ze sobą.</text>
+<circle cx="68" cy="1021" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="1025" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">Nie podawaj 5 V na VCC czujników, jeśli moduł podciąga SDA/SCL do VCC — 5 V trafiłoby na linie I2C.</text>
+<circle cx="68" cy="1050" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="1054" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">* Zasilanie Wemosa 5 V przez USB lub pin 5V oraz zasilanie czujników z 3V3 to typowy układ,</text>
+<text x="82" y="1083" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">niepotwierdzony zdjęciem instalacji.</text>
+<circle cx="68" cy="1108" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="1112" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">MQTT: publikacja co 60 s (retained); komendy temperature, distance, reset na ESP_02_inCommand.</text>
+<circle cx="68" cy="1137" r="2.6" fill="#1E3A5F"/>
+<text x="82" y="1141" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13.2" font-weight="normal" fill="#1A1A1A" text-anchor="start">OTA: host ESP-02-ota-vl53l0x, port 8266.</text>
+<rect x="1060" y="880" width="500" height="290" rx="10" fill="#FAFBFC" stroke="#CFD8DC" stroke-width="1.5"/>
+<text x="1080" y="908" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="start">Legenda przewodów</text>
+<line x1="1080" y1="942" x2="1128" y2="942" stroke="#D32F2F" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="1080" cy="942" r="4" fill="#D32F2F"/><circle cx="1128" cy="942" r="4" fill="#D32F2F"/>
+<text x="1144" y="947" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">5 V  —  zasilanie Wemosa (USB albo pin 5V) *</text>
+<line x1="1080" y1="974" x2="1128" y2="974" stroke="#C62828" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="1080" cy="974" r="4" fill="#C62828"/><circle cx="1128" cy="974" r="4" fill="#C62828"/>
+<text x="1144" y="979" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">3,3 V  —  3V3 Wemosa → VCC obu czujników</text>
+<line x1="1080" y1="1006" x2="1128" y2="1006" stroke="#212121" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="1080" cy="1006" r="4" fill="#212121"/><circle cx="1128" cy="1006" r="4" fill="#212121"/>
+<text x="1144" y="1011" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">GND  —  G Wemosa → GND obu czujników</text>
+<line x1="1080" y1="1038" x2="1128" y2="1038" stroke="#1565C0" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="1080" cy="1038" r="4" fill="#1565C0"/><circle cx="1128" cy="1038" r="4" fill="#1565C0"/>
+<text x="1144" y="1043" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">SDA  —  D2 (GPIO4) → SDA obu czujników</text>
+<line x1="1080" y1="1070" x2="1128" y2="1070" stroke="#2E7D32" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="1080" cy="1070" r="4" fill="#2E7D32"/><circle cx="1128" cy="1070" r="4" fill="#2E7D32"/>
+<text x="1144" y="1075" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">SCL  —  D1 (GPIO5) → SCL obu czujników</text>
+<text x="1080" y="1112" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#4A5560" text-anchor="start">●  połączenie (węzeł) przewodów tej samej linii</text>
+<text x="1080" y="1134" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#4A5560" text-anchor="start">⌒  przeskok: przewody krzyżują się bez połączenia</text>
+<text x="1080" y="1156" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#4A5560" text-anchor="start">*  założenie — niepotwierdzone zdjęciem</text>
+<text x="800" y="1180" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#7A8690" text-anchor="middle">Piny I2C według szkicu  ·  zasilanie oznaczone * to założenie  ·  bez haseł i danych logowania</text>
+</svg>
